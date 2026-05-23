@@ -1,0 +1,1 @@
+const l={debug(o,e){console.log(`%c[ASCENSION] ${o}`,"color:#00d4ff;font-weight:bold",e??"")},info(o,e){console.info(`%c[ASCENSION] ${o}`,"color:#10b981;font-weight:bold",e??"")},warn(o,e){console.warn(`%c[ASCENSION] ${o}`,"color:#f59e0b;font-weight:bold",e??"")},error(o,e){console.error(`%c[ASCENSION] ${o}`,"color:#ef4444;font-weight:bold",e??"")}};export{l};
